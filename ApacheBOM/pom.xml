@@ -3,13 +3,13 @@
     <modelVersion>4.1.0</modelVersion>
 
     <parent>
-        <groupId>com.guicedee</groupId>
+        <groupId>guiced.net</groupId>
         <artifactId>versioner</artifactId>
         <version>2.6.0</version>
         <relativePath>../Versioner</relativePath>
     </parent>
 
-    <groupId>com.guicedee</groupId>
+    <groupId>guiced.net</groupId>
     <artifactId>apache-bom</artifactId>
     <version>2.6.0</version>
 
@@ -46,7 +46,7 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>com.guicedee.maven</groupId>
+                <groupId>guiced.net.maven</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
                 <version>${flatten-maven-plugin.version}</version>
                 <configuration>
