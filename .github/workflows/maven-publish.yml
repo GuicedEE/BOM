@@ -7,6 +7,7 @@ on:
         description: Run a release to maven central
         default: false
   push:
+    branches: [main, master]
 env:
   GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
   GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
@@ -31,6 +32,7 @@ jobs:
       apachecxf: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.apachecxf }}
       apachecommons: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.apachecommons }}
       smallrye: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.smallrye }}
+      vertx: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.vertx }}
       guicedee: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.guicedee }}
     steps:
       - uses: actions/checkout@v6.0.2
@@ -39,6 +41,7 @@ jobs:
         if: github.event_name == 'push'
         id: filter
         with:
+          base: ${{ github.ref }}
           filters: |
             versioner:
               - 'Versioner/pom.xml'
@@ -64,6 +67,8 @@ jobs:
               - 'ApacheBOM/pom.xml'
             smallrye:
               - 'SmallRyeBOM/pom.xml'
+            vertx:
+              - 'VertxBOM/pom.xml'
             guicedee:
               - 'pom.xml'
   # Layer 1: Versioner (root - no BOM dependencies)
@@ -75,6 +80,20 @@ jobs:
     with:
       baseDir: 'Versioner/'
       name: 'Versioner'
+      snapshotOnly: ${{ github.event_name == 'push' }}
+      publishToCentral: ${{inputs.centralRelease}}
+    secrets: inherit
+
+  Vertx:
+    uses: GuicedEE/Workflows/.github/workflows/bom.yml@master
+    if: ${{ !cancelled() && needs.detect-changes.outputs.vertx == 'true' }}
+    needs:
+      - detect-changes
+      - Versioner
+    with:
+      baseDir: 'VertxBOM/'
+      name: 'Vert.x BOM'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
@@ -88,6 +107,7 @@ jobs:
     with:
       baseDir: 'StandaloneBOM/'
       name: 'Standalone'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
@@ -101,6 +121,7 @@ jobs:
     with:
       baseDir: 'JakartaBOM/'
       name: 'Jakarta'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Apache-Commons:
@@ -112,6 +133,7 @@ jobs:
     with:
       baseDir: 'ApacheBOM/'
       name: 'Apache'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Apache-CXF:
@@ -123,6 +145,7 @@ jobs:
     with:
       baseDir: 'ApacheCXFBOM/'
       name: 'Apache CXF'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Google:
@@ -134,6 +157,7 @@ jobs:
     with:
       baseDir: 'GoogleBOM/'
       name: 'Google'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   JBoss:
@@ -145,6 +169,7 @@ jobs:
     with:
       baseDir: 'JBossBOM/'
       name: 'JBoss'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Hibernate:
@@ -156,6 +181,7 @@ jobs:
     with:
       baseDir: 'HibernateBOM/'
       name: 'Hibernate'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Swagger:
@@ -167,6 +193,7 @@ jobs:
     with:
       baseDir: 'SwaggerBOM/'
       name: 'Swagger'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   SmallRye:
@@ -178,6 +205,7 @@ jobs:
     with:
       baseDir: 'SmallRyeBOM/'
       name: 'SmallRye'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
   Tests:
@@ -189,6 +217,7 @@ jobs:
     with:
       baseDir: 'TestLayoutBOM/'
       name: 'Test Layouts'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
@@ -203,6 +232,7 @@ jobs:
     with:
       baseDir: 'FasterXMLBOM/'
       name: 'FasterXML'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
@@ -221,5 +251,6 @@ jobs:
     with:
       baseDir: ''
       name: 'Guiced BOM'
+      snapshotOnly: ${{ github.event_name == 'push' }}
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit

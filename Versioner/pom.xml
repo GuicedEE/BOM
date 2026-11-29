@@ -17,9 +17,7 @@
         <commercetools.version>20.4.0</commercetools.version>
         <firebase.version>9.12.0</firebase.version>
         <project.scm.baseUrl>https://github.com</project.scm.baseUrl>
-        <project.scm.repoUrl>https://maven.pkg.github.com</project.scm.repoUrl>
         <project.scm.nameUrl>/GuicedEE/BOM</project.scm.nameUrl>
-        <project.scm.packages>/guicedee/packages</project.scm.packages>
 
         <project.baseUrl>${project.scm.baseUrl}${project.scm.nameUrl}</project.baseUrl>
 
@@ -599,19 +597,6 @@
         <url>${project.baseUrl}/actions</url>
     </ciManagement>
 
-    <distributionManagement>
-        <repository>
-            <id>github</id>
-            <name>GitHub Guiced Packages</name>
-            <url>${project.scm.repoUrl}${project.scm.packages}</url>
-        </repository>
-        <snapshotRepository>
-            <id>github</id>
-            <name>GitHub Guiced Packages</name>
-            <url>${project.scm.repoUrl}${project.scm.packages}</url>
-        </snapshotRepository>
-    </distributionManagement>
-
     <repositories>
         <repository>
             <id>guicednet-releases</id>
@@ -628,8 +613,14 @@
 
     <pluginRepositories>
         <pluginRepository>
-            <id>github</id>
-            <url>https://maven.pkg.github.com/guicedee/packages</url>
+            <id>guicednet-releases</id>
+            <url>https://maven.guiced.net/releases/</url>
+            <snapshots><enabled>false</enabled></snapshots>
+        </pluginRepository>
+        <pluginRepository>
+            <id>guicednet-snapshots</id>
+            <url>https://maven.guiced.net/snapshots/</url>
+            <releases><enabled>false</enabled></releases>
             <snapshots><enabled>true</enabled></snapshots>
         </pluginRepository>
     </pluginRepositories>
