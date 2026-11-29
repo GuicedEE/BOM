@@ -4,7 +4,7 @@
 
     <groupId>guiced.net</groupId>
     <artifactId>versioner</artifactId>
-    <version>2.6.0</version>
+    <version>2.7.0-SNAPSHOT</version>
 
     <packaging>pom</packaging>
 
@@ -19,7 +19,7 @@
         <project.scm.baseUrl>https://github.com</project.scm.baseUrl>
         <project.scm.repoUrl>https://maven.pkg.github.com</project.scm.repoUrl>
         <project.scm.nameUrl>/GuicedEE/BOM</project.scm.nameUrl>
-        <project.scm.packages>/GuicedEE/Packages</project.scm.packages>
+        <project.scm.packages>/guicedee/packages</project.scm.packages>
 
         <project.baseUrl>${project.scm.baseUrl}${project.scm.nameUrl}</project.baseUrl>
 
@@ -27,8 +27,8 @@
         <project.reporting.outputEncoding>${project.build.sourceEncoding}</project.reporting.outputEncoding>
         <maven.consumer.pom>false</maven.consumer.pom>
 
-        <guicedee.version>2.6.0</guicedee.version>
-        <guicedee.config.version>2.6.0</guicedee.config.version>
+        <guicedee.version>2.7.0-SNAPSHOT</guicedee.version>
+        <guicedee.config.version>2.7.0-SNAPSHOT</guicedee.config.version>
 
         <expressly.version>6.0.0</expressly.version>
 
@@ -374,7 +374,7 @@
         <okhttp.version>5.5.1</okhttp.version>
         <okio.version>3.18.2</okio.version>
 
-        <flatten-maven-plugin.version>2.0</flatten-maven-plugin.version>
+        <flatten-maven-plugin.version>2.7.0-SNAPSHOT</flatten-maven-plugin.version>
 
         <postgres.version>42.7.14</postgres.version>
         <scram.version>3.4</scram.version>
@@ -611,6 +611,28 @@
             <url>${project.scm.repoUrl}${project.scm.packages}</url>
         </snapshotRepository>
     </distributionManagement>
+
+    <repositories>
+        <repository>
+            <id>guicednet-releases</id>
+            <url>https://maven.guiced.net/releases/</url>
+            <snapshots><enabled>false</enabled></snapshots>
+        </repository>
+        <repository>
+            <id>guicednet-snapshots</id>
+            <url>https://maven.guiced.net/snapshots/</url>
+            <releases><enabled>false</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+    </repositories>
+
+    <pluginRepositories>
+        <pluginRepository>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/guicedee/packages</url>
+            <snapshots><enabled>true</enabled></snapshots>
+        </pluginRepository>
+    </pluginRepositories>
 
     <build>
         <pluginManagement>
