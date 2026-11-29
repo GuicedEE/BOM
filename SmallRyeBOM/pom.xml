@@ -190,7 +190,7 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>microprofile-jwt-auth-api</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>

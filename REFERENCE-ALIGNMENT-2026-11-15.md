@@ -5,7 +5,7 @@ Completed locally on 15 November 2026. No deployment, publication, push, or tag 
 The remaining platform references were corrected in **63 POMs** across JWebMP, ActivityMaster, EntityAssist, Guiced examples, and outlying service/test consumers. The existing 121 core release modules already declared 2.6.0.
 
 - Consumer Guiced parent, Versioner, and BOM selections now use 2.6.0. Independent application/library artifact versions remain unchanged.
-- **45 example BOM imports** now use `${guicedee.version}`: 44 previously used `${project.version}`, and GraphQL/Basic hardcoded 2.5.0.
+- **45 example BOM imports** now use `${guiced.version}`: 44 previously used `${project.version}`, and GraphQL/Basic hardcoded 2.5.0.
 - The Angular Maven plugin now imports Guiced 2.6.0 and is included in the root JWebMP profile, so consumer verification rebuilds it.
 - The two EntityAssist website checkouts now declare `maven.asm.version=9.11.1`. Their standalone models previously failed because importing a BOM did not supply this property for compiler-plugin dependencies. Official Apache Maven plugin versions were preserved.
 - The generated KaTeX dependency now matches ngx-markdown 22's supported range, `>=0.16.0 <0.19.0`. This fixes the strict npm resolution failure encountered during the website build.

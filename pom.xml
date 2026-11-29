@@ -88,16 +88,16 @@
 
     <dependencyManagement>
         <dependencies>
-            <dependency><groupId>guiced.net</groupId><artifactId>kotlin</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net</groupId><artifactId>cdi</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net</groupId><artifactId>native-image</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net</groupId><artifactId>kotlin-mutiny</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>mutiny-kotlin</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>vertx-lang-kotlin-coroutines</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>okio</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>zstd-jni</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>commercetools</artifactId><version>${guicedee.version}</version></dependency>
-            <dependency><groupId>guiced.net.services</groupId><artifactId>firebase-admin</artifactId><version>${guicedee.version}</version></dependency>
+            <dependency><groupId>guiced.net</groupId><artifactId>kotlin</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net</groupId><artifactId>cdi</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net</groupId><artifactId>native-image</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net</groupId><artifactId>kotlin-mutiny</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>mutiny-kotlin</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>vertx-lang-kotlin-coroutines</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>okio</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>zstd-jni</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>commercetools</artifactId><version>${guiced.version}</version></dependency>
+            <dependency><groupId>guiced.net.services</groupId><artifactId>firebase-admin</artifactId><version>${guiced.version}</version></dependency>
             <!-- Service wrapper versions also exported by StandaloneBOM.
                  Keep these managed here while the broad StandaloneBOM import below is disabled. -->
             <dependency>
@@ -219,116 +219,116 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>jna-platform</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>jna-platform-bridge</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>health-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>com.ibm.mq.jakarta.client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>health</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>fault-tolerance-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>fault-tolerance</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>rest-client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>metrics</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>telemetry</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>mail-client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>ibmmq</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>telemetry-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>testcontainers</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>vertx-mutiny</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hibernate-reactive</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>web</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>persistence</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>websockets</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
@@ -361,13 +361,13 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>cerial</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>rabbitmq</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
@@ -380,140 +380,140 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>jwt</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>vertx-rabbitmq</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>vertx-kafka</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>vertx-cassandra</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>vertx</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>service-discovery</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>runtime-autoconfigure</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>service-registry</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cache-api</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>nrjavaserial</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>azure-identity</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>apache-cxf-rt-security</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>apache-cxf-rt-transports-http</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cxf-rt-frontend-jaxrs</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cxf-rt-rs-service-description-openapi-v3</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>inject</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>hazelcast</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.representations</groupId>
                 <artifactId>excel-representation</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.representations</groupId>
                 <artifactId>xml-representation</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.representations</groupId>
                 <artifactId>json-representation</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>postgresql</artifactId>
 
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
@@ -527,21 +527,21 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>openapi</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>graphql</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>swagger-ui</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
@@ -566,76 +566,76 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>commons-beanutils</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${beanutils.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>openpdf</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${openpdf.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>apache-poi-ooxml</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${poi.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>org.apache.cxf</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${cxf.core.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>config-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>commons-math3</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${math.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>commons-csv</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${csv.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>commons-collections4</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${collections.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>apache-poi</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${poi.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>commons-fileupload</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${fileupload.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>aopalliance-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${aop.version}</version>-->
             </dependency>
 
@@ -682,7 +682,7 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>json</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${org.json.version}</version>-->
             </dependency>
 
@@ -714,46 +714,46 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hazelcast-all</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>vertx-hazelcast</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hazelcast-hibernate</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>rest</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>web-services</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cache-annotations-ri-guice</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cache-annotations-ri-common</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
 
             </dependency>
 
@@ -766,7 +766,7 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>mssql-jdbc</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
@@ -786,7 +786,7 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>javax.security.jacc</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
@@ -800,26 +800,26 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hibernate-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>kafka-client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <!-- Nimbus OAuth2/OIDC with its non-modular runtime dependencies. -->
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>oauth2-oidc-sdk</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>keycloak-api</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
@@ -827,53 +827,53 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>graphql-java</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>java-dataloader</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <!-- Reactive Streams shaded JPMS service (module org.reactivestreams) -->
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>reactive-streams</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <!-- MongoDB driver chain, shaded into named JPMS modules so jlink images stay clean. -->
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>bson</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>bson-record-codec</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>mongodb-driver-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>mongodb-driver-reactivestreams</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>reactor-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hibernate-validator</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${maven.hibernate.validator.version}</version>-->
             </dependency>
 
@@ -901,40 +901,40 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>hibernate-jcache</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${maven.hibernate.version}</version>-->
             </dependency>
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>ehcache</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${maven.hibernate.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>jandex</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${jandex.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>bcrypt</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guava.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>uadetector-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>uadetector-resources</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <!-- Undertow -->
@@ -956,13 +956,13 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>amqp-client</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>javassist</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${javassist.version}</version>-->
 
             </dependency>
@@ -970,42 +970,42 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>mapstruct</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${mapstruct.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>guice</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guice.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>guice-assistedinject</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guice.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>guice-grapher</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guice.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>guice-jmx</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guice.version}</version>-->
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>guice-jndi</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${guice.version}</version>-->
             </dependency>
 
@@ -1026,7 +1026,7 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>swagger</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <!--<version>${io.swagger.version}</version>-->
             </dependency>
 
@@ -1039,13 +1039,13 @@
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>cloudevents</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>guiced.net.services</groupId>
                 <artifactId>metrics-core</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
             </dependency>
 
 
@@ -1241,49 +1241,49 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>vertx-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
            <!-- <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>apache-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>fasterxml-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>standalone-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>jakarta-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>google-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>tests-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <scope>import</scope>
                 <type>pom</type>
             </dependency>-->

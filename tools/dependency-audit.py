@@ -109,7 +109,7 @@ for directory, dirs, files in os.walk(ROOT):
 
 # Freeze actual official plugin version properties, never arbitrary maven.* library properties.
 frozen = official_plugin_props | {p for p in props if p.startswith('javadoc.')} | {
-    'guicedee.version','guicedee.config.version','jdk.release'
+    'guiced.version','guicedee.config.version','jdk.release'
 }
 selected = {p:u for p,u in usages.items() if p not in frozen}
 coordinates = sorted({(u['group'],u['artifact']) for rows in selected.values() for u in rows} | {(u['group'],u['artifact']) for u in additional_usages if u['classification'] in {'local-override','hardcoded'} and u['group'] and u['artifact'] and '${' not in u['group']+u['artifact']})

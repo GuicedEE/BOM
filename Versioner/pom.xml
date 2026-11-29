@@ -27,7 +27,7 @@
         <project.reporting.outputEncoding>${project.build.sourceEncoding}</project.reporting.outputEncoding>
         <maven.consumer.pom>false</maven.consumer.pom>
 
-        <guicedee.version>2.7.0-SNAPSHOT</guicedee.version>
+        <guiced.version>2.7.0-SNAPSHOT</guiced.version>
         <guicedee.config.version>2.7.0-SNAPSHOT</guicedee.config.version>
 
         <expressly.version>6.0.0</expressly.version>
