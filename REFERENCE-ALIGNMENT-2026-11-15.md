@@ -1,30 +1,30 @@
-# GuicedEE 2.6.0 consumer reference alignment
+# Guiced 2.6.0 consumer reference alignment
 
 Completed locally on 15 November 2026. No deployment, publication, push, or tag was performed.
 
-The remaining platform references were corrected in **63 POMs** across JWebMP, ActivityMaster, EntityAssist, GuicedEE examples, and outlying service/test consumers. The existing 121 core release modules already declared 2.6.0.
+The remaining platform references were corrected in **63 POMs** across JWebMP, ActivityMaster, EntityAssist, Guiced examples, and outlying service/test consumers. The existing 121 core release modules already declared 2.6.0.
 
-- Consumer GuicedEE parent, Versioner, and BOM selections now use 2.6.0. Independent application/library artifact versions remain unchanged.
+- Consumer Guiced parent, Versioner, and BOM selections now use 2.6.0. Independent application/library artifact versions remain unchanged.
 - **45 example BOM imports** now use `${guicedee.version}`: 44 previously used `${project.version}`, and GraphQL/Basic hardcoded 2.5.0.
-- The Angular Maven plugin now imports GuicedEE 2.6.0 and is included in the root JWebMP profile, so consumer verification rebuilds it.
+- The Angular Maven plugin now imports Guiced 2.6.0 and is included in the root JWebMP profile, so consumer verification rebuilds it.
 - The two EntityAssist website checkouts now declare `maven.asm.version=9.11.1`. Their standalone models previously failed because importing a BOM did not supply this property for compiler-plugin dependencies. Official Apache Maven plugin versions were preserved.
 - The generated KaTeX dependency now matches ngx-markdown 22's supported range, `>=0.16.0 <0.19.0`. This fixes the strict npm resolution failure encountered during the website build.
 - Failed npm commands now throw for both standard and application-only Angular workspaces. Three process-based regression tests cover failure and success; the previous standard-workspace path could print Maven `BUILD SUCCESS` without a browser bundle.
 
 ## Verification
 
-Maven 4.0.0-rc-7 wrapper, Oracle JDK 25, Node 24.22.1. Isolated fixture directories contain copied source POMs/resources and their own `.mvn` roots/configuration; they do not include the GuicedEE framework reactor. Maven checks used offline resolution against the existing local repository, without GuicedEE version overrides. The frontend used normal npm dependency resolution, with no `--force` or `--legacy-peer-deps`.
+Maven 4.0.0-rc-7 wrapper, Oracle JDK 25, Node 24.22.1. Isolated fixture directories contain copied source POMs/resources and their own `.mvn` roots/configuration; they do not include the Guiced framework reactor. Maven checks used offline resolution against the existing local repository, without Guiced version overrides. The frontend used normal npm dependency resolution, with no `--force` or `--legacy-peer-deps`.
 
 | Check | Result |
 | --- | --- |
 | JWebMP and ActivityMaster parent/BOM local installs | Passed from isolated copies |
 | Angular Maven plugin compile/package/install | Passed from isolated source; installed POM selects 2.6.0 and installed JAR SHA-256 matches the built JAR |
-| Current website application and plugin dependency graphs | All selected GuicedEE artifacts at 2.6.0; nine in the plugin graph |
+| Current website application and plugin dependency graphs | All selected Guiced artifacts at 2.6.0; nine in the plugin graph |
 | All 45 changed example effective models | Platform selections at 2.6.0 |
 | Eight additional isolated consumer/plugin effective models | Passed; existing upstream-versioned managed alias noted below |
 | Inject, Config, and CDI examples | `verify` passed, full runtime jlink images created, and all three images ran and shut down successfully |
 | Generator tests | 10 passed, zero failures/errors/skips, including three new npm process tests |
-| Isolated GuicedEE website | Java compilation, Guice bootstrap, TypeScript generation, strict npm install, and Angular production build passed |
+| Isolated Guiced website | Java compilation, Guice bootstrap, TypeScript generation, strict npm install, and Angular production build passed |
 | Generated frontend dependency tree | `npm ls --depth=0` passed; Angular 22.2.6, ngx-markdown 22.1.1, KaTeX 0.18.10 |
 | Failure propagation through the rebuilt Maven plugin | Fake npm exit 23 caused Maven exit 1 and `BUILD FAILURE` |
 | Root JWebMP reactor validation | Passed with the Angular Maven plugin included |
@@ -34,7 +34,7 @@ The example projects contain no unit tests: their validation above is compilatio
 
 ## Retained references and warnings
 
-- `website-backend-jlink` still selects `website-backend:2.5.0`, matching that application's artifact version. The backend framework property/model selects GuicedEE 2.6.0. Application artifact versions are independent of framework dependency versions.
+- `website-backend-jlink` still selects `website-backend:2.5.0`, matching that application's artifact version. The backend framework property/model selects Guiced 2.6.0. Application artifact versions are independent of framework dependency versions.
 - The StandaloneBOM contains an existing, unused managed alias `com.guicedee.modules.services:jSerialComm:2.11.4` driven by the upstream `jserialcomm.version` property. It is recorded as an explicit exception in the model assertions; it is not present in the verified website application/plugin graphs. The actual serial library uses `com.fazecast:jSerialComm`. No nonexistent 2.6.0 wrapper was substituted.
 - Historical release documentation, independent Maven-plugin versions, and the private WASI experiment's baseline were not rewritten.
 - Existing website Angular template/CommonJS/CSS warnings and logging stream-close messages during shutdown remain. They did not prevent the verified production output. This change does not claim to resolve those separate issues.

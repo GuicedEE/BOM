@@ -15,8 +15,8 @@
 
     <packaging>pom</packaging>
 
-    <name>Guiced EE BOM</name>
-    <description>The BOM for Guiced EE</description>
+    <name>Guiced BOM</name>
+    <description>The BOM for Guiced</description>
     <url>https://guicedee.com</url>
 
     <licenses>

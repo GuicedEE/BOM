@@ -1,4 +1,4 @@
-# Final dependency refresh for GuicedEE 2.4.0
+# Final dependency refresh for Guiced 2.4.0
 
 Reviewed on 14 October 2026 against live Maven Central metadata and upstream
 release documentation. This refresh keeps the release coordinates at 2.4.0.

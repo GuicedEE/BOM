@@ -1,6 +1,6 @@
 # Dependency refresh: 23 October 2026
 
-Audited 262 central dependency properties covering 461 Maven coordinates in 214 GuicedEE POMs against live Maven Central metadata. Selected stable updates within existing major versions. Project release versions, build-plugin pins, enhancement-plugin pins and Javadoc-only pins are unchanged.
+Audited 262 central dependency properties covering 461 Maven coordinates in 214 Guiced POMs against live Maven Central metadata. Selected stable updates within existing major versions. Project release versions, build-plugin pins, enhancement-plugin pins and Javadoc-only pins are unchanged.
 
 | Property | Previous | Selected |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Evidence is retained at the DevSuite root under `target/version-update-2026-10-2
 Validation completed:
 
 - BOM and parent reactor installation passed.
-- The 120-module GuicedEE BOM, JWebMP BOM, service-wrapper and framework reactor installed successfully with tests skipped. Javadoc generation was skipped.
+- The 120-module Guiced BOM, JWebMP BOM, service-wrapper and framework reactor installed successfully with tests skipped. Javadoc generation was skipped.
 - A subsequent 70-module service-wrapper reactor passed with `-Dmaven.jar.forceCreation=true`, ensuring incremental packaging did not reuse previously shaded JARs.
 - Byte comparisons matched 934 Reactor classes, 157 Batik SVG generator classes and 70 Mutiny Vert.x core classes against the selected upstream JARs. The comparison excludes Reactor annotation metadata and the two existing Java-authored Mutiny overrides.
 - The effective Vert.x consumer POM resolves Vert.x 5.2.2, Mutiny 3.3.1, bindings 4.1.0, Micrometer 1.17.2 and Jackson databind 3.2.4.

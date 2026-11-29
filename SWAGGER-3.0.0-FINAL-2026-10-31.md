@@ -3,7 +3,7 @@
 Replaced `io.swagger.version`'s timestamped snapshot with the Maven Central
 release `3.0.0`. `io.swagger.jakarta.version` continues to alias it, so all six
 official Swagger artifacts stay aligned. Removed the snapshot repository from
-the shaded wrapper. GuicedEE release versions and other dependency pins are
+the shaded wrapper. Guiced release versions and other dependency pins are
 unchanged.
 
 Validated on Java 25 using the pinned Maven 4.0.0-rc-7 wrapper:

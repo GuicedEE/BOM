@@ -285,7 +285,7 @@
                 <artifactId>vertx-web-graphql</artifactId>
                 <version>${vertx.version}</version>
                 <exclusions>
-                    <!-- Use the GuicedEE shaded JPMS modules instead of the automatic-module jars -->
+                    <!-- Use the Guiced shaded JPMS modules instead of the automatic-module jars -->
                     <exclusion>
                         <groupId>com.graphql-java</groupId>
                         <artifactId>graphql-java</artifactId>
@@ -345,7 +345,7 @@
                         <groupId>org.reactivestreams</groupId>
                         <artifactId>reactive-streams</artifactId>
                     </exclusion>
-                    <!-- Use the GuicedEE shaded JPMS module
+                    <!-- Use the Guiced shaded JPMS module
                          (guiced.net.services:commons-collections4) instead of the
                          raw jar, otherwise two modules named org.apache.commons.collections4
                          land on the module path. -->

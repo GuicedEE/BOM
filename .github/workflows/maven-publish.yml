@@ -1,4 +1,4 @@
-name: Guiced EE (BOM)
+name: Guiced (BOM)
 on:
   workflow_dispatch:
     inputs:
@@ -206,7 +206,7 @@ jobs:
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
-  # Layer 5: GuicedEE root BOM (depends on Apache, FasterXML, Standalone, Jakarta, Google, Tests)
+  # Layer 5: Guiced root BOM (depends on Apache, FasterXML, Standalone, Jakarta, Google, Tests)
   GuicedEE:
     uses: GuicedEE/Workflows/.github/workflows/bom.yml@master
     if: ${{ !cancelled() && needs.detect-changes.outputs.guicedee == 'true' }}
@@ -220,6 +220,6 @@ jobs:
       - Tests
     with:
       baseDir: ''
-      name: 'Guiced-EE BOM'
+      name: 'Guiced BOM'
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit

@@ -570,7 +570,7 @@
     </licenses>
 
     <organization>
-        <name>Guiced EE</name>
+        <name>Guiced</name>
         <url>http://guicedee.com</url>
     </organization>
 
@@ -602,12 +602,12 @@
     <distributionManagement>
         <repository>
             <id>github</id>
-            <name>GitHub Guiced EE Packages</name>
+            <name>GitHub Guiced Packages</name>
             <url>${project.scm.repoUrl}${project.scm.packages}</url>
         </repository>
         <snapshotRepository>
             <id>github</id>
-            <name>GitHub Guiced EE Packages</name>
+            <name>GitHub Guiced Packages</name>
             <url>${project.scm.repoUrl}${project.scm.packages}</url>
         </snapshotRepository>
     </distributionManagement>

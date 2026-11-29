@@ -8,7 +8,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 
-parser = argparse.ArgumentParser(description='Audit centralized GuicedEE dependency properties against Maven Central.')
+parser = argparse.ArgumentParser(description='Audit centralized Guiced dependency properties against Maven Central.')
 parser.add_argument('--root', type=Path, default=Path.cwd())
 parser.add_argument('--out', type=Path, required=True)
 parser.add_argument('--inventory-only', action='store_true')
@@ -118,7 +118,7 @@ def fetch(coordinate):
     group, artifact = coordinate
     url = 'https://repo.maven.apache.org/maven2/' + group.replace('.','/') + '/' + artifact + '/maven-metadata.xml'
     try:
-        req = urllib.request.Request(url, headers={'User-Agent':'GuicedEE-dependency-audit/1.0'})
+        req = urllib.request.Request(url, headers={'User-Agent':'Guiced-dependency-audit/1.0'})
         data = urllib.request.urlopen(req,timeout=30).read()
         xml = ET.fromstring(data)
         return coordinate, {'url':url,'versions':[v.text for v in xml.findall('./versioning/versions/version')], 'lastUpdated':xml.findtext('./versioning/lastUpdated')}
