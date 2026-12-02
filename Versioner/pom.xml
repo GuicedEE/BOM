@@ -46,7 +46,7 @@
         <maven.failsafe.version>3.5.5</maven.failsafe.version>
         <maven.resources.version>3.5.0</maven.resources.version>
         <maven.release.version>3.3.1</maven.release.version>
-        <maven.versions.version>2.25.1</maven.versions.version>
+        <maven.versions.version>2.25.3</maven.versions.version>
         <maven.verifyier.version>1.1</maven.verifyier.version>
         <maven.asm.version>9.11.1</maven.asm.version>
         <maven.gpg.version>3.2.8</maven.gpg.version>
@@ -65,11 +65,11 @@
         <javaparser-core>3.28.2</javaparser-core>
         <aop.version>1.0.0</aop.version>
 
-        <build.helper.maven.plugin.version>3.8.0</build.helper.maven.plugin.version>
+        <build.helper.maven.plugin.version>3.9.0</build.helper.maven.plugin.version>
         <netbeans.hint.license>apache20</netbeans.hint.license>
         <license.dir>${basedir}</license.dir>
 
-        <sonarqube.version>5.8.0.7211</sonarqube.version>
+        <sonarqube.version>5.9.0.7382</sonarqube.version>
         <java-support.version>8.4.1</java-support.version>
 
         <jacoco.version>0.8.16</jacoco.version>
@@ -94,11 +94,11 @@
         <esapi.version>2.7.0.0</esapi.version>
         <classgraph.version>6.0.2</classgraph.version>
         <antlr.version>2.7.7</antlr.version>
-        <amqp.client.version>5.37.1</amqp.client.version>
+        <amqp.client.version>5.38.0</amqp.client.version>
 
         <batik.version>1.20</batik.version>
 
-        <micrometer.version>1.17.2</micrometer.version>
+        <micrometer.version>1.18.0</micrometer.version>
         <dropwizard.version>4.2.40</dropwizard.version>
 
         <ant.version>1.10.18</ant.version>
@@ -123,7 +123,7 @@
         <snakeyaml.engine.version>3.2</snakeyaml.engine.version>
         <sparsebitset.version>1.3</sparsebitset.version>
         <zstdjni.version>1.5.7-20</zstdjni.version>
-        <tica.version>3.3.3</tica.version>
+        <tica.version>3.4.0</tica.version>
         <typescript4j.version>0.4.0</typescript4j.version>
         <rhino.version>1.9.2</rhino.version>
         <rome.version>2.1.0</rome.version>
@@ -153,20 +153,18 @@
         <opentelemetry.version>1.68.0</opentelemetry.version>
 
         <!--  Hibernate -->
-        <maven.hibernate.validator.version>9.1.6.Final</maven.hibernate.validator.version>
-        <!-- Track the latest stable minor/patch releases of ORM, Reactive and Models.
-             Check Reactive's supported ORM series and verify compatibility with its declared
-             baseline: Reactive 4.5.12.Final declares ORM 7.4.13.Final; we manage ORM 7.4.14.Final.
-             Keep the processor aligned with ORM; the enhancement plugin is pinned separately. -->
-        <maven.hibernate.version>7.4.15.Final</maven.hibernate.version>
-        <maven.hibernate.reactive.version>4.5.14.Final</maven.hibernate.reactive.version>
-        <maven.hibernate.models.version>1.3.4</maven.hibernate.models.version>
+        <maven.hibernate.validator.version>9.2.0.Final</maven.hibernate.validator.version>
+        <!-- Reactive 5.1.0.CR3 targets ORM 8.0.0.CR2, Jakarta Persistence 4.0.0-M8 and Vert.x 5.2.3. -->
+        <maven.hibernate.version>8.0.0.CR2</maven.hibernate.version>
+        <maven.hibernate.reactive.version>5.1.0.CR3</maven.hibernate.reactive.version>
+        <hibernate.accessor.version>0.1.0</hibernate.accessor.version>
+        <maven.hibernate.models.version>1.3.5</maven.hibernate.models.version>
         <maven.hibernate.commons.annotations.version>7.0.7.Final</maven.hibernate.commons.annotations.version>
         <maven.hibernate.jpa.persistence.version>1.0.2.Final</maven.hibernate.jpa.persistence.version>
         <!-- org.hibernate.orm:hibernate-maven-plugin (bytecode enhancement) has a separate pin.
              org.hibernate.orm:hibernate-processor (static metamodel Entity_ generation)
              follows ${maven.hibernate.version} in HibernateBOM. -->
-        <maven.hibernate.enhance.version>7.4.15.Final</maven.hibernate.enhance.version>
+        <maven.hibernate.enhance.version>8.0.0.CR2</maven.hibernate.enhance.version>
         <antlr4-runtime.version>4.13.2</antlr4-runtime.version>
 
         <typesafe.version>1.4.10</typesafe.version>
@@ -216,11 +214,11 @@
         <neethi.version>3.2.4</neethi.version>
         <oauth.version>20100527</oauth.version>
         <xmlschema.core.version>2.3.3</xmlschema.core.version>
-        <wss4j.version>4.0.2</wss4j.version>
+        <wss4j.version>4.0.3</wss4j.version>
         <xmlsec.version>4.0.4</xmlsec.version>
-        <wss4j.security.common.version>4.0.2</wss4j.security.common.version>
+        <wss4j.security.common.version>4.0.3</wss4j.security.common.version>
         <wss4j.bindings.version>2.0.0</wss4j.bindings.version>
-        <wss4j.policy.version>4.0.2</wss4j.policy.version>
+        <wss4j.policy.version>4.0.3</wss4j.policy.version>
 
         <velocity.engine.version>2.4.1</velocity.engine.version>
         <opensaml.version>5.1.1</opensaml.version>
@@ -250,11 +248,11 @@
 
         <jsr305.version>3.0.2</jsr305.version>
         <findbugs.annotation.version>3.0.1</findbugs.annotation.version>
-        <checkerqual.version>4.4.0</checkerqual.version>
-        <errorprone.version>2.52.0</errorprone.version>
+        <checkerqual.version>4.5.0</checkerqual.version>
+        <errorprone.version>2.53.0</errorprone.version>
         <listenablefuture.version>9999.0-empty-to-avoid-conflict-with-guava</listenablefuture.version>
         <j2obc.version>3.1</j2obc.version>
-        <animalsniffer.version>1.29.1</animalsniffer.version>
+        <animalsniffer.version>1.29.2</animalsniffer.version>
         <failureacces.version>1.0.3</failureacces.version>
 
         <guava.version>33.8.0-jre</guava.version>
@@ -272,7 +270,7 @@
         <jakarta.com.sun.activation.version>2.0.1</jakarta.com.sun.activation.version>
         <jakarta.validation.version>3.1.1</jakarta.validation.version>
         <jakarta.faces.version>4.1.3</jakarta.faces.version>
-        <glassfish.faces.version>4.1.20</glassfish.faces.version>
+        <glassfish.faces.version>4.1.22</glassfish.faces.version>
         <jakarta.json.version>2.1.3</jakarta.json.version>
         <jakarta.json.bind.version>3.0.4</jakarta.json.bind.version>
         <jakarta.cdi.api.version>4.1.0</jakarta.cdi.api.version>
@@ -291,7 +289,7 @@
         <jakarta.xml.jaxb.api.version>4.0.5</jakarta.xml.jaxb.api.version>
         <jakarta.xml.jaxb.glassfish.api.version>4.0.9</jakarta.xml.jaxb.glassfish.api.version>
         <jakarta.xml.ws.api.version>4.0.3</jakarta.xml.ws.api.version>
-        <jakarta.persistence.api.version>3.2.0</jakarta.persistence.api.version>
+        <jakarta.persistence.api.version>4.0.0-M8</jakarta.persistence.api.version>
         <jakarta.transaction.api.version>2.0.1</jakarta.transaction.api.version>
         <jakarta.websocket.api.version>2.2.0</jakarta.websocket.api.version>
         <jakarta.inject.api.version>2.0.1</jakarta.inject.api.version>
@@ -306,10 +304,10 @@
         <jakarta.mail.version>2.0.2</jakarta.mail.version>
 
         <jandex.version>3.6.1</jandex.version>
-        <jaxen.version>2.0.6</jaxen.version>
+        <jaxen.version>2.1.0</jaxen.version>
         <org.json.version>20260814</org.json.version>
         <kafka.client.version>4.4.0</kafka.client.version>
-        <openpdf.version>3.0.5</openpdf.version>
+        <openpdf.version>3.0.7</openpdf.version>
         <primefaces.version>11.0.24</primefaces.version>
         <qdox.version>2.2.0</qdox.version>
         <jcache.api.version>1.1.1</jcache.api.version>
@@ -320,7 +318,7 @@
         <dropwizard.metrics-core.version>4.2.40</dropwizard.metrics-core.version>
         <jdom.version>2.0.6.1</jdom.version>
 
-        <mssql.jdbc>13.6.2</mssql.jdbc>
+        <mssql.jdbc>13.6.3</mssql.jdbc>
         <mssql.driver.jdbc>11.2.4</mssql.driver.jdbc>
 
         <!-- JBoss -->
@@ -355,18 +353,18 @@
         <junit.platform.version>6.1.3</junit.platform.version>
         <hamcrest.version>1.3</hamcrest.version>
         <assertj.version>3.27.7</assertj.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
 
         <aspectj.version>1.9.27</aspectj.version>
 
         <junit.version>4.13.2</junit.version>
 
 
-        <selenium.version>4.52.0</selenium.version>
-        <selenium.drivers.version>4.52.0</selenium.drivers.version>
+        <selenium.version>4.54.0</selenium.version>
+        <selenium.drivers.version>4.54.0</selenium.drivers.version>
         <selenium.jupiter.version>5.1.1</selenium.jupiter.version>
         <bonigarcia.selenium.jupiter.version>6.3.2</bonigarcia.selenium.jupiter.version>
-        <webdrivermanager.version>6.4.0</webdrivermanager.version>
+        <webdrivermanager.version>6.4.1</webdrivermanager.version>
 
         <jmh.version>1.37</jmh.version>
         <okhttp.version>5.5.1</okhttp.version>
@@ -374,17 +372,17 @@
 
         <flatten-maven-plugin.version>2.7.0-SNAPSHOT</flatten-maven-plugin.version>
 
-        <postgres.version>42.7.14</postgres.version>
+        <postgres.version>42.7.15</postgres.version>
         <scram.version>3.4</scram.version>
         <scram.sasl.version>2.4</scram.sasl.version>
         <snappy.version>1.1.10.12</snappy.version>
 
-        <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
+        <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
         <doxia-site-renderer.version>2.1.0</doxia-site-renderer.version>
         <waffle-jna.version>3.7.0</waffle-jna.version>
         <javax.money.moneta.version>1.4.5</javax.money.moneta.version>
         <javax.money.version>1.1</javax.money.version>
-        <javafx.version>21.0.13</javafx.version>
+        <javafx.version>21.0.13.1</javafx.version>
         <ojdbc.version>23.26.4.0.0</ojdbc.version>
         <joda.time.version>2.15.1</joda.time.version>
         <paranamer.version>2.8.3</paranamer.version>
@@ -393,7 +391,7 @@
         <osgi.annotations.version>1.5.1</osgi.annotations.version>
         <terracota.statistics.version>2.1.3</terracota.statistics.version>
 
-        <spring.version>7.0.10</spring.version>
+        <spring.version>7.1.0</spring.version>
 
         <jspecify.version>1.0.1</jspecify.version>
         <reactive.streams.version>1.0.4</reactive.streams.version>
@@ -404,21 +402,21 @@
         <java.dataloader.version>6.0.0</java.dataloader.version>
 
         <!-- Nimbus versions resolved by NE1 World; keep the SDK and JOSE aligned. -->
-        <nimbus.oauth2.oidc.version>11.39</nimbus.oauth2.oidc.version>
-        <nimbus.jose.jwt.version>10.10</nimbus.jose.jwt.version>
+        <nimbus.oauth2.oidc.version>11.39.1</nimbus.oauth2.oidc.version>
+        <nimbus.jose.jwt.version>10.11</nimbus.jose.jwt.version>
         <nimbus.content.type.version>2.3</nimbus.content.type.version>
         <nimbus.lang.tag.version>1.7</nimbus.lang.tag.version>
         <json.smart.version>2.6.1</json.smart.version>
         <jcip.annotations.version>1.0-1</jcip.annotations.version>
 
 
-        <smallrye.mutiny.version>3.3.1</smallrye.mutiny.version>
-        <smallrye.reactive.version>4.1.0</smallrye.reactive.version>
+        <smallrye.mutiny.version>3.3.2</smallrye.mutiny.version>
+        <smallrye.reactive.version>4.1.1</smallrye.reactive.version>
         <smallrye.config.version>3.18.3</smallrye.config.version>
         <microprofile.config.version>3.1.3</microprofile.config.version>
         <microprofile.metrics.version>5.1.2</microprofile.metrics.version>
         <smallrye.metrics.version>5.1.0</smallrye.metrics.version>
-        <smallrye.commons.version>2.21.1</smallrye.commons.version>
+        <smallrye.commons.version>2.22.1</smallrye.commons.version>
 
         <ibm.mq.version>10.0.1.0</ibm.mq.version>
 
@@ -428,7 +426,7 @@
         <vertx.version>5.2.3</vertx.version>
         <vertx.mutiny.version>3.23.1</vertx.mutiny.version>
         <jboss-marshalling.version>2.3.0</jboss-marshalling.version>
-        <netty-tcnative.version>2.0.85.Final</netty-tcnative.version>
+        <netty-tcnative.version>2.0.86.Final</netty-tcnative.version>
 
         <cloudevents.version>5.1.0</cloudevents.version>
 
@@ -437,8 +435,8 @@
                "automatic module cannot be used with jlink: org.mongodb.bson.record.codec"
              They arrive transitively via io.vertx:vertx-mongo-client and are shaded into
              named modules under com.guicedee.modules.services. -->
-        <mongodb.version>5.14.0</mongodb.version>
-        <reactor.core.version>3.8.8</reactor.core.version>
+        <mongodb.version>5.15.0</mongodb.version>
+        <reactor.core.version>3.9.0</reactor.core.version>
 
         <testcontainers.version>2.0.5</testcontainers.version>
         <testcontainers.oraclefree.version>2.0.5</testcontainers.oraclefree.version>
@@ -455,7 +453,7 @@
         <central.publishing.skip>true</central.publishing.skip>
 
         <keycloak.version>26.8.2</keycloak.version>
-        <webauthn4j.version>0.32.0.RELEASE</webauthn4j.version>
+        <webauthn4j.version>0.32.1.RELEASE</webauthn4j.version>
 
 
         <!-- Service wrapper dependencies: runtime versions are managed by StandaloneBOM. -->

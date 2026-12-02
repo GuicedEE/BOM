@@ -85,6 +85,18 @@
     <dependencyManagement>
         <dependencies>
 
+            <!-- ORM and Validator use the same accessor API and bytecode implementation. -->
+            <dependency>
+                <groupId>org.hibernate.accessor</groupId>
+                <artifactId>hibernate-accessor</artifactId>
+                <version>${hibernate.accessor.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.hibernate.accessor</groupId>
+                <artifactId>hibernate-accessor-bytebuddy</artifactId>
+                <version>${hibernate.accessor.version}</version>
+            </dependency>
+
             <!-- Explicit overrides BEFORE hibernate-platform import so our versions win -->
             <dependency>
                 <groupId>net.bytebuddy</groupId>
