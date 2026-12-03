@@ -55,6 +55,7 @@ jobs:
               - 'JBossBOM/pom.xml'
             jakarta:
               - 'JakartaBOM/pom.xml'
+              - 'Versioner/pom.xml'
             hibernate:
               - 'HibernateBOM/pom.xml'
             google:
@@ -71,6 +72,8 @@ jobs:
               - 'VertxBOM/pom.xml'
             guicedee:
               - 'pom.xml'
+              - 'JakartaBOM/pom.xml'
+              - 'Versioner/pom.xml'
   # Layer 1: Versioner (root - no BOM dependencies)
   Versioner:
     uses: GuicedEE/Workflows/.github/workflows/bom.yml@master

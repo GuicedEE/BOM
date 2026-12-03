@@ -297,6 +297,7 @@
             </dependency>
 
             <dependency>
+                <!-- Hibernate ORM 8 consumes the Jakarta Persistence 4 API managed by Versioner. -->
                 <groupId>jakarta.persistence</groupId>
                 <artifactId>jakarta.persistence-api</artifactId>
                 <version>${jakarta.persistence.api.version}</version>
