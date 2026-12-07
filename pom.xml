@@ -741,6 +741,16 @@
                 <artifactId>resteasy-core</artifactId>
                 <version>${guiced.version}</version>
             </dependency>
+            <dependency>
+                <groupId>guiced.net.services</groupId>
+                <artifactId>httpclient</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>guiced.net.services</groupId>
+                <artifactId>httpcore</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>guiced.net</groupId>
