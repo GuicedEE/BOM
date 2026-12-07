@@ -26,6 +26,7 @@ jobs:
       swagger: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.swagger }}
       jboss: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.jboss }}
       jakarta: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.jakarta }}
+      jakarta-core-profile-10: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.jakarta-core-profile-10 }}
       hibernate: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.hibernate }}
       google: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.google }}
       fasterxml: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.fasterxml }}
@@ -55,6 +56,9 @@ jobs:
               - 'JBossBOM/pom.xml'
             jakarta:
               - 'JakartaBOM/pom.xml'
+              - 'Versioner/pom.xml'
+            jakarta-core-profile-10:
+              - 'CoreProfile10BOM/pom.xml'
               - 'Versioner/pom.xml'
             hibernate:
               - 'HibernateBOM/pom.xml'
@@ -100,7 +104,20 @@ jobs:
       publishToCentral: ${{inputs.centralRelease}}
     secrets: inherit
 
-  # Layer 2: Standalone (depends on Versioner only)
+  # Layer 2: BOMs that depend on Versioner only
+  Jakarta-Core-Profile-10:
+    uses: GuicedEE/Workflows/.github/workflows/bom.yml@master
+    if: ${{ !cancelled() && needs.detect-changes.outputs.jakarta-core-profile-10 == 'true' }}
+    needs:
+      - detect-changes
+      - Versioner
+    with:
+      baseDir: 'CoreProfile10BOM/'
+      name: 'Jakarta Core Profile 10 BOM'
+      snapshotOnly: ${{ github.event_name == 'push' }}
+      publishToCentral: ${{inputs.centralRelease}}
+    secrets: inherit
+
   Standalone:
     uses: GuicedEE/Workflows/.github/workflows/bom.yml@master
     if: ${{ !cancelled() && needs.detect-changes.outputs.standalone == 'true' }}
