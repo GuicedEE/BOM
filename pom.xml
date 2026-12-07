@@ -737,6 +737,12 @@
             </dependency>
 
             <dependency>
+                <groupId>guiced.net.services</groupId>
+                <artifactId>resteasy-core</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+
+            <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>web-services</artifactId>
                 <version>${guiced.version}</version>
