@@ -1,6 +1,6 @@
 # Guiced Jakarta Core Profile 10 BOM
 
-For a [Jakarta Core Profile 10](https://jakarta.ee/specifications/coreprofile/10/) assembly, import `guiced.net:jakarta-core-profile-10-bom` at the Guiced runtime version before the general Guiced BOM in the application's `dependencyManagement`. Maven uses the first imported management entry when both BOMs manage a coordinate.
+For a [Jakarta Core Profile 10](https://jakarta.ee/specifications/coreprofile/10/) assembly, import `com.guicedee:jakarta-core-profile-10-bom` at the Guiced runtime version before the general Guiced BOM in the application's `dependencyManagement`. Maven uses the first imported management entry when both BOMs manage a coordinate.
 
 | API | Version |
 | --- | --- |
