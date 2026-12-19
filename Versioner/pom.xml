@@ -95,7 +95,7 @@
         <esapi.version>2.7.0.0</esapi.version>
         <classgraph.version>6.0.3</classgraph.version>
         <antlr.version>2.7.7</antlr.version>
-        <amqp.client.version>5.38.0</amqp.client.version>
+        <amqp.client.version>5.39.0</amqp.client.version>
 
         <batik.version>1.20</batik.version>
 
@@ -257,7 +257,7 @@
         <failureacces.version>1.0.3</failureacces.version>
 
         <guava.version>33.8.0-jre</guava.version>
-        <protobuf.version>4.37.0</protobuf.version>
+        <protobuf.version>4.37.1</protobuf.version>
 
         <guice.version>7.0.0</guice.version>
         <zxing.version>3.5.4</zxing.version>
