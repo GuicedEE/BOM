@@ -19,3 +19,18 @@ packaging and coordinated compatibility pins. Jackson annotations follow
 the Jackson BOM. Project and local flatten-plugin versions remain unchanged.
 
 Local evidence is in DevSuite/target/version-update-examples-1220.
+
+## Approved publication refresh
+
+The 17:41 audit compared all 486 coordinates with the validated website run.
+H2 was the only new stable candidate. Versioner now manages H2 2.6.260
+(previously 2.5.252) through StandaloneBOM. All previously recorded pins
+remain unchanged, including the official Maven plugins.
+
+The Maven 4.0.0-rc-7 wrapper installed Versioner and StandaloneBOM.
+Persistence resolved H2 2.6.260 in test scope. All seven EmbeddedReactiveResetTest
+cases passed with no skips on the module path. An isolated writable Maven cache
+and reactor output directory avoided a locked REST JAR and stale unshaded
+telemetry output. The ZXing round trip passed again.
+
+Evidence is in DevSuite/target/website-approved-refresh-20261220174103.

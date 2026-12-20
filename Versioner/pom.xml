@@ -129,7 +129,7 @@
         <rhino.version>1.9.3</rhino.version>
         <rome.version>2.1.2</rome.version>
 
-        <h2.db.api>2.5.252</h2.db.api>
+        <h2.db.api>2.6.260</h2.db.api>
 
         <nrjavaserial.version>5.2.1</nrjavaserial.version>
         <jserialcomm.version>2.11.4</jserialcomm.version>
