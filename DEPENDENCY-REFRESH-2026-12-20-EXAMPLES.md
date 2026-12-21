@@ -34,3 +34,13 @@ and reactor output directory avoided a locked REST JAR and stale unshaded
 telemetry output. The ZXing round trip passed again.
 
 Evidence is in DevSuite/target/website-approved-refresh-20261220174103.
+
+## Project browser publication check
+
+The live audit of 659 POMs, 281 properties and 486 coordinates matched the
+previous review after the H2 update to 2.6.260. There were no new upgrades,
+parse errors or unresolved usages. Central directory listings confirmed the
+single Barbecue and Barcode4J Light versions. The earlier retained pins and
+local overrides still apply, including the Apache Maven plugins. Both Maven
+launchers reported 4.0.0-rc-7. Evidence is in
+`DevSuite/target/version-update-2026-12-20-examples/`.
