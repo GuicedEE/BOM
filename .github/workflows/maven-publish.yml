@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   detect-changes:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.GUICED_CI_RUNNER || 'ubuntu-latest' }}
     outputs:
       versioner: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.versioner }}
       standalone: ${{ github.event_name == 'workflow_dispatch' && 'true' || steps.filter.outputs.standalone }}
