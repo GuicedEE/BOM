@@ -599,6 +599,24 @@
 
             <dependency>
                 <groupId>com.guicedee.services</groupId>
+                <artifactId>smallrye-openapi-model</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.guicedee.services</groupId>
+                <artifactId>smallrye-openapi-core</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.guicedee.services</groupId>
+                <artifactId>smallrye-openapi-jaxrs</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.guicedee.services</groupId>
                 <artifactId>commons-math3</artifactId>
                 <version>${guiced.version}</version>
                 <!--<version>${math.version}</version>-->
