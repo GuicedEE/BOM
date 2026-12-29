@@ -617,6 +617,12 @@
 
             <dependency>
                 <groupId>com.guicedee.services</groupId>
+                <artifactId>microprofile-rest-client-api</artifactId>
+                <version>${guiced.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.guicedee.services</groupId>
                 <artifactId>commons-math3</artifactId>
                 <version>${guiced.version}</version>
                 <!--<version>${math.version}</version>-->
